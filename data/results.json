@@ -2968,9 +2968,57 @@
       "tier": "VALUE",
       "on_ticket": false,
       "status": "pending"
+    },
+    {
+      "id": 1549075,
+      "kickoff": "2026-12-07T18:00:00+00:00",
+      "league": "Superliga",
+      "league_id": 119,
+      "country": "Denmark",
+      "home": "Viborg",
+      "away": "Sonderjyske",
+      "pick": "home",
+      "pick_team": "Viborg",
+      "odd": 1.43,
+      "score": 5,
+      "tier": "SAFE",
+      "on_ticket": true,
+      "status": "pending"
+    },
+    {
+      "id": 1570481,
+      "kickoff": "2026-12-07T20:00:00+00:00",
+      "league": "La Liga",
+      "league_id": 140,
+      "country": "Spain",
+      "home": "Sevilla",
+      "away": "Malaga",
+      "pick": "home",
+      "pick_team": "Sevilla",
+      "odd": 1.45,
+      "score": 4,
+      "tier": "VALUE",
+      "on_ticket": true,
+      "status": "pending"
+    },
+    {
+      "id": 1556727,
+      "kickoff": "2026-12-07T20:00:00+00:00",
+      "league": "Premiership",
+      "league_id": 179,
+      "country": "Scotland",
+      "home": "Hibernian",
+      "away": "Rangers",
+      "pick": "away",
+      "pick_team": "Rangers",
+      "odd": 1.61,
+      "score": 4,
+      "tier": "VALUE",
+      "on_ticket": true,
+      "status": "pending"
     }
   ],
-  "updated_at": "2026-12-05T21:45:16.068Z",
+  "updated_at": "2026-12-06T21:39:17.128Z",
   "summary": {
     "overall": {
       "won": 29,
@@ -2981,7 +3029,7 @@
       "breakeven_rate": 61.7,
       "units": 0.17
     },
-    "pending": 138,
+    "pending": 141,
     "tiers": {
       "ULTRA_SAFE": {
         "won": 9,
